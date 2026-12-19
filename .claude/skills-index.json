@@ -1,0 +1,32 @@
+[
+  {
+    "name": "superpowers:brainstorming",
+    "keywords": ["新機能", "機能追加", "設計", "アイデア", "作りたい", "仕組みを作", "feature", "design"],
+    "guidance": "実装の前に、意図・要件・設計案を幅を持って洗い出し、ユーザーと合意する。"
+  },
+  {
+    "name": "superpowers:writing-plans",
+    "keywords": ["計画", "プラン", "手順", "段取り", "進め方", "plan"],
+    "guidance": "複数ステップの作業は、コードに触る前に作業計画を書き、ユーザーのレビューを受ける。"
+  },
+  {
+    "name": "superpowers:test-driven-development",
+    "keywords": ["実装", "コーディング", "コードを書", "関数", "バグ修正", "implement", "テスト"],
+    "guidance": "実装コードより先に失敗するテストを書き、テストが通る最小の実装を行う。"
+  },
+  {
+    "name": "superpowers:systematic-debugging",
+    "keywords": ["バグ", "エラー", "動かない", "動いてない", "失敗", "落ちる", "原因", "おかしい", "bug", "error", "fail"],
+    "guidance": "修正案を出す前に、再現・観測・原因の切り分けを行う。推測での修正やフォールバックで回避しない。"
+  },
+  {
+    "name": "superpowers:verification-before-completion",
+    "keywords": ["完了", "終わった", "できた", "コミット", "プッシュ", "PR", "マージ", "commit", "push", "merge"],
+    "guidance": "完了・修正済みと報告する前に、検証コマンドを実行して出力を確認する。根拠なしに成功を主張しない。"
+  },
+  {
+    "name": "superpowers:requesting-code-review",
+    "keywords": ["レビュー", "見直し", "review"],
+    "guidance": "大きな実装の完了時やマージ前に、要件を満たしているかレビューを行う。"
+  }
+]
