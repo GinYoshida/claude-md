@@ -17,3 +17,8 @@ Claude Code 用の個人設定 (CLAUDE.md) 置き場。
 ```bash
 echo '{"prompt":"バグの原因を調べて"}' | python3 .claude/hooks/select_skills.py
 ```
+
+### 複数リポジトリの会話への適用
+
+複数リポジトリを接続したクラウドの会話では、リポジトリ内の `.claude/settings.json` が読まれない。
+そのため、クラウド環境のセットアップスクリプトで本リポジトリを `/opt/claude-md` に取得し、`user-settings.json` をユーザー単位の設定 (`~/.claude/settings.json`) として配置する。
