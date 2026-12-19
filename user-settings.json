@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 /opt/claude-md/.claude/hooks/select_skills.py"
+          }
+        ]
+      }
+    ]
+  }
+}
