@@ -22,3 +22,16 @@ echo '{"prompt":"バグの原因を調べて"}' | python3 .claude/hooks/select_s
 
 複数リポジトリを接続したクラウドの会話では、リポジトリ内の `.claude/settings.json` が読まれない。
 そのため、クラウド環境のセットアップスクリプトで本リポジトリを `/opt/claude-md` に取得し、`user-settings.json` をユーザー単位の設定 (`~/.claude/settings.json`) として配置する。
+
+### スキル本体の導入
+
+台帳のスキル名 (`superpowers:*`) を Skill ツールから呼び出すには、`superpowers` をプラグインとして導入する必要がある。
+リポジトリを会話へ接続するだけでは、Skill ツールの一覧に載らない。
+そのため、同じセットアップスクリプトで、上記の設定の配置より後に次を実行する(導入時に `~/.claude/settings.json` へ追記されるため)。
+
+```bash
+claude plugin marketplace add GinYoshida/superpowers
+claude plugin install superpowers@superpowers-dev
+```
+
+導入の確認は、新しい会話で `claude plugin list` を実行し、`superpowers@superpowers-dev` が `enabled` であることを見る。
