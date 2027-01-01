@@ -28,5 +28,10 @@
     "name": "superpowers:requesting-code-review",
     "keywords": ["レビュー", "見直し", "review"],
     "guidance": "大きな実装の完了時やマージ前に、要件を満たしているかレビューを行う。"
+  },
+  {
+    "name": "huggingface-skills:huggingface-papers",
+    "keywords": ["文献", "論文", "先行研究", "arxiv"],
+    "guidance": "Hugging Face Papers と arXiv を検索し、題名・公開日・URL を示す。手元の文献メモと照合し、本文を読んだものと未読のものを区別する。"
   }
 ]
