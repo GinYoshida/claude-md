@@ -38,13 +38,26 @@ cp /opt/claude-md/CLAUDE.md ~/.claude/CLAUDE.md
 
 ### スキル本体の導入
 
-台帳のスキル名 (`superpowers:*`) を Skill ツールから呼び出すには、`superpowers` をプラグインとして導入する必要がある。
+台帳のスキルを Skill ツールから呼び出すには、プラグインとして導入する必要がある。
 リポジトリを会話へ接続するだけでは、Skill ツールの一覧に載らない。
 そのため、同じセットアップスクリプトで、上記の設定の配置より後に次を実行する(導入時に `~/.claude/settings.json` へ追記されるため)。
 
 ```bash
 claude plugin marketplace add GinYoshida/superpowers
+claude plugin marketplace add NVIDIA/nvidia-kaggle
 claude plugin install superpowers@superpowers-dev
+claude plugin install data@anthropic-plugin-directory
+claude plugin install nvidia-kaggle@nvidia-kaggle
+claude plugin install huggingface-skills@anthropic-plugin-directory
 ```
 
-導入の確認は、新しい会話で `claude plugin list` を実行し、`superpowers@superpowers-dev` が `enabled` であることを見る。
+| プラグイン | 発行元 | 用途 |
+|---|---|---|
+| `superpowers` | obra (フォークを使用) | 設計・計画・デバッグなどの進め方 |
+| `data` | Anthropic | データの概観、統計分析、可視化、分析結果の検算 |
+| `nvidia-kaggle` | NVIDIA | Kaggle の議論・公開ノートブック・解法の調査 |
+| `huggingface-skills` | Hugging Face | 文献検索、データセット参照、モデル学習 |
+
+文献検索には、クラウド環境のネットワーク設定で `huggingface.co` を許可する必要がある。
+
+導入の確認は、新しい会話で `claude plugin list` を実行し、上記の 4 件が `enabled` であることを見る。
