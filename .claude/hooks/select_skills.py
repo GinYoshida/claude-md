@@ -25,11 +25,11 @@ def select(prompt: str, index: list[dict]) -> list[dict]:
 
 
 def render(selected: list[dict]) -> str:
-    lines = ["[skill-selector] この入力に該当するスキルです。作業の前に必ず適用してください。"]
+    lines = ["[skill-selector] この入力に該当する可能性があるスキルの候補です。まだ呼び出さないでください。"]
     for entry in selected:
         lines.append(f"- {entry['name']}(一致: {', '.join(entry['hits'])})")
         lines.append(f"  要点: {entry['guidance']}")
-    lines.append("同名のスキルが Skill ツールで利用可能な場合は、要点だけで済ませず本体を呼び出してください。")
+    lines.append("入力の意図に合う候補があれば、作業の前に、使いたいスキル名と理由を 1 行ずつ示し、使ってよいかユーザーに確認してください。承認後に Skill ツールで本体を呼び出します。意図に合わない候補は、触れずに無視してください。")
     return "\n".join(lines)
 
 
